@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Öğretmen Paylaşımı Kurucu (GNOME)
+Comment=Windows sunucudaki öğretmen paylaşımını GNOME oturumunda otomatik bağlar
+Exec=pkexec /usr/local/sbin/ogretmen_paylasim_gnome.py
+Icon=network-server
+Terminal=false
+Categories=System;Settings;Network;
+OnlyShowIn=GNOME;
+
